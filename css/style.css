@@ -7,8 +7,9 @@
 body {
   background-color: rgb(7, 79, 157);
   text-align: center;
-  padding: 200px 0px;
+  padding-top: 200px;
   font-weight: 700;
+    margin-bottom: 200px;
     
 
 }
@@ -89,3 +90,4 @@ body {
 
 
  }
+
