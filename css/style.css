@@ -7,8 +7,9 @@
 body {
   background-color: rgb(7, 79, 157);
   text-align: center;
-  padding-top: 200px;
+  padding: 200px 0px;
   font-weight: 700;
+    
 
 }
 .accordion {
@@ -85,5 +86,6 @@ body {
    margin: 30px;
    font-weight: 700;
    padding: 25px 35px;
+
 
  }
